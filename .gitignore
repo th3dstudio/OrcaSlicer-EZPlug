@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.bak
+*.tmp
+th3d_ezplug.py.sha256
